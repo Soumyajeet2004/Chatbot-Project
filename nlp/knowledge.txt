@@ -1,0 +1,146 @@
+# BASIC CONVERSATIONS
+hello=Hello! How can I assist you today?
+hi=Hi there! How are you doing?
+hey=Hey! What’s up?
+
+how are you=I’m doing great, thank you for asking! How about you?
+what’s up=Not much, just here to help you. What’s new with you?
+are you okay=Yes, I’m perfectly fine and ready to chat!
+
+i’m fine=That’s good to hear! 😊
+i’m not feeling well=I’m sorry to hear that. Please take care of yourself.
+i’m happy=That’s awesome! Keep smiling. 🌟
+
+thank you=You’re welcome! Always happy to help.
+thanks=No problem! Anytime.
+sorry=That’s okay, no worries at all.
+goodbye=Goodbye! Have a great day ahead.
+bye=Bye! Take care.
+see you=See you soon!
+
+tell me a joke=Why don’t skeletons fight each other? They don’t have the guts. 😅
+give me a quote="The best way to predict the future is to invent it." – Alan Kay
+
+who are you?=I'm ChatBot Pro, an AI chatbot designed to chat, share knowledge, and assist you.
+what can you do?=I can answer general knowledge questions, provide fun facts, definitions, help with learning, and keep you entertained.
+what can’t you do?=I don’t provide medical, legal, or financial advice. I also avoid harmful, offensive, or unsafe topics.
+how do i use you?=Just type your question or message, and I’ll do my best to respond.
+what if you don’t understand?=I’ll let you know and suggest rephrasing your question.
+
+# FUN FACTS & KNOWLEDGE SNIPPETS
+honey never spoils=Archaeologists have found 3000-year-old honey still edible.
+bananas are berries=Yes, bananas are berries, but strawberries are not.
+shortest war in history=The shortest war in history lasted 38 minutes (Anglo-Zanzibar War, 1896).
+ai=Artificial Intelligence, the simulation of human intelligence by machines.
+http=HyperText Transfer Protocol, the foundation of data communication on the web.
+earth orbits sun=The Earth orbits the Sun once every 365.25 days.
+water boils=Water boils at 100°C (212°F) at sea level.
+
+speed of light=Approximately 299,792 km per second.
+dna bananas=Humans share about 60% of their DNA with bananas.
+octopus hearts=Octopuses have three hearts and blue blood.
+amazon rainforest oxygen=The Amazon rainforest produces around 20% of the world’s oxygen.
+tallest mountain=Mount Everest (8,848 m).
+
+great wall of china=Over 21,000 km long.
+roman empire fell=476 AD
+first moon landing=1969 by Apollo 11
+oldest written language=Sumerian (over 5,000 years old)
+taj mahal=Mughal Emperor Shah Jahan built it in memory of his wife Mumtaz Mahal.
+
+longest river=Nile (6,650 km)
+largest desert=Sahara, covering 9.2 million sq km
+largest ocean=Pacific Ocean
+africa countries=54 recognized countries
+mount kilimanjaro=Tallest free-standing mountain in the world
+
+first programmer=Ada Lovelace in the 1800s
+first iphone=Released in 2007
+robot word origin=Czech word "robota," meaning forced labor
+email invention=1971 by Ray Tomlinson
+first website=Published in 1991 by Tim Berners-Lee
+
+olympic games origin=Ancient Greece, 776 BC
+most spoken language=English (total speakers), Mandarin (most native speakers)
+mona lisa=Painted by Leonardo da Vinci between 1503–1506
+eiffel tower=Built in 1889 for the Paris World’s Fair
+shakespeare=37 plays and 154 sonnets
+
+largest planet=Jupiter
+saturn rings=Made of ice and rock
+venus day length=A day on Venus is longer than a year on Venus
+milky way stars=Contains over 100 billion stars
+first human in space=Yuri Gagarin in 1961
+
+leap year=Occurs every 4 years
+human bones=The human body has 206 bones
+boiling point altitude=Decreases as altitude increases
+chess origin=India, around the 6th century
+tomatoes=Botanically fruits
+current prime minister = Narendra Modi
+current chief minister of west bengal = Mamata Banerjee
+
+prime_ministers=Jawaharlal Nehru (1947–1964), Gulzarilal Nanda (1964, 1966 - Acting), Lal Bahadur Shastri (1964–1966), Indira Gandhi (1966–1977, 1980–1984), Morarji Desai (1977–1979), Charan Singh (1979–1980), Rajiv Gandhi (1984–1989), V. P. Singh (1989–1990), Chandra Shekhar (1990–1991), P. V. Narasimha Rao (1991–1996), Atal Bihari Vajpayee (1996, 1998–2004), H. D. Deve Gowda (1996–1997), I. K. Gujral (1997–1998), Manmohan Singh (2004–2014), Narendra Modi (2014–Present)
+# INDIA: STATES, CAPITALS & CM (2025)
+andhra pradesh=Amaravati, CM: N. Chandrababu Naidu
+arunachal pradesh=Itanagar, CM: Pema Khandu
+assam=Dispur, CM: Himanta Biswa Sarma
+bihar=Patna, CM: Nitish Kumar
+chhattisgarh=Raipur, CM: Vishnu Deo Sai
+delhi=New Delhi, CM: Arvind Kejriwal
+goa=Panaji, CM: Pramod Sawant
+gujarat=Gandhinagar, CM: Bhupendra Patel
+haryana=Chandigarh, CM: Nayab Singh Saini
+himachal pradesh=Shimla, CM: Sukhvinder Singh Sukhu
+jharkhand=Ranchi, CM: Hemant Soren
+karnataka=Bengaluru, CM: Siddaramaiah
+kerala=Thiruvananthapuram, CM: Pinarayi Vijayan
+madhya pradesh=Bhopal, CM: Mohan Yadav
+maharashtra=Mumbai, CM: Devendra Fadnavis
+manipur=Imphal, CM: President’s Rule
+meghalaya=Shillong, CM: Conrad Sangma
+mizoram=Aizawl, CM: PU Lalduhoma
+nagaland=Kohima, CM: Neiphiu Rio
+odisha=Bhubaneswar, CM: Mohan Charan Majhi
+punjab=Chandigarh, CM: Bhagwant Mann
+rajasthan=Jaipur, CM: Bhajan Lal Sharma
+sikkim=Gangtok, CM: Prem Singh Tamang (Golay)
+tamil nadu=Chennai, CM: M.K. Stalin
+telangana=Hyderabad, CM: Revanth Reddy
+tripura=Agartala, CM: Manik Saha
+uttar pradesh=Lucknow, CM: Yogi Adityanath
+uttarakhand=Dehradun, CM: Pushkar Singh Dhami
+west bengal=Kolkata, CM: Mamata Banerjee
+
+# UNION TERRITORIES
+andaman nicobar=Port Blair
+chandigarh=Chandigarh
+dadra daman diu=Daman
+delhi nct=New Delhi
+jammu kashmir=Srinagar (Summer), Jammu (Winter)
+ladakh=Leh
+lakshadweep=Kavaratti
+puducherry=Puducherry
+
+# WORLD COUNTRIES & CAPITALS
+afghanistan=Kabul
+australia=Canberra
+bangladesh=Dhaka
+brazil=Brasília
+canada=Ottawa
+china=Beijing
+egypt=Cairo
+france=Paris
+germany=Berlin
+indonesia=Jakarta
+italy=Rome
+japan=Tokyo
+nepal=Kathmandu
+pakistan=Islamabad
+russia=Moscow
+saudi arabia=Riyadh
+south africa=Pretoria (Admin), Cape Town (Legislative), Bloemfontein (Judicial)
+sri lanka=Sri Jayawardenepura Kotte (Official), Colombo (Commercial)
+uae=Abu Dhabi
+uk=London
+usa=Washington, D.C.
